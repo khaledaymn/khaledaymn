@@ -1,4 +1,3 @@
-## Hi there 👋
 <h1 align="center">Hi 👋, I'm Khaled Ayman</h1>
 <h3 align="center">Back-End .NET Developer | Front-End Developer (Angular 19) | From Egypt</h3>
 
